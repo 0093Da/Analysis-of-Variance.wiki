@@ -39,7 +39,9 @@ Ronald Fisher in 1921 published first application of the analysis of variance. A
 
 **4. Algorithm With Mathematical Notations & Diagrams** 
 
-Variance - Variance gives a measure of how the data distributes itself about the mean or expected value.
+**Variance **
+
+ Variance gives a measure of how the data distributes itself about the mean or expected value.
 
 ![](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAA0-AAAAJDgzOGM0ZGE5LWVkYmItNGIyZS1hNDQ2LWZmMmZhMzExODA3ZQ.png)
 
@@ -53,38 +55,26 @@ x̄ = Mean of the data
 
 n = Total number of values.
 
-Normal Distribution - The normal distribution is defined by the Normal equation :
+**Normal Distribution** 
+
+The normal distribution is defined by the Normal equation.Normal equation - The value of the random variable Y is:
 
 ![](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAznAAAAJDAwNjUxYzBiLTNkYTEtNGMxYi05NDkyLTU2MDBjODk5MTVmMQ.png)
-
-Normal equation - The value of the random variable Y is:
-
-
 
 
 where X is a normal random variable, μ is the mean, σ is the standard deviation, π is approximately 3.14159, and e is approximately 2.71828.The random variable X in the normal equation is called the normal random variable. The normal equation is the probability density function for the normal distribution.
 
-t - Test - A t-test is a statistical examination of two population means. A two-sample t-test examines whether two samples are different and is commonly used when the variances of two normal distributions are unknown and when an experiment uses a small sample size. For example, a t-test could be used to compare the average floor routine score of the U.S. women's Olympic gymnastic team to the average floor routine score of China's women's team.
+**LOGIC**
 
-F - Distribution - The F-distribution is the distribution of ratios of two independent estimators of the population variances. The main use of F-distribution is to test whether two independent samples have been drawn for the normal populations with the same variance, or if two independent estimates of the population variance are homogeneous or not, since it is often desirable to compare two variances rather than two averages. For instance, college administrators would prefer two college professors grading exams to have the same variation in their grading. For this, the F-test can be used.
+The calculations of ANOVA can be characterized as computing a number of means and variances, dividing two variances and comparing the ratio to a handbook value to determine statistical significance. Calculating a treatment effect is then trivial, "the effect of any treatment is estimated by taking the difference between the mean of the observations which receive the treatment and the general mean"
 
-In order to perform F-test of two variances, it is important that the following are true:
+**Partitioning of the sum of squares**
 
-The populations from which the two samples are drawn are normally distributed.
-The two populations are independent of each other.
-If the two populations have equal variances, then s12 and s22 are close in value and F is close to 1. But if the two population variances are very different, s12 and s22 tend to be very different, too.
+ANOVA uses traditional standardized terminology. The definitional equation of sample variance is {\displaystyle s^{2}=\textstyle {\frac {1}{n-1}}\sum (y_{i}-{\bar {y}})^{2}} s^2=\textstyle\frac{1}{n-1}\sum(y_i-\bar{y})^2, where the divisor is called the degrees of freedom (DF), the summation is called the sum of squares (SS), the result is called the mean square (MS) and the squared terms are deviations from the sample mean. ANOVA estimates 3 sample variances: a total variance based on all the observation deviations from the grand mean, an error variance based on all the observation deviations from their appropriate treatment means, and a treatment variance. The treatment variance is based on the deviations of treatment means from the grand mean, the result being multiplied by the number of observations in each treatment to account for the difference between the variance of observations and the variance of means.
 
-Choosing s12 as the larger sample variance causes the ratio to be greater than 1. If s12 and s22 are far apart, then F is a large number. Therefore, if F is close to 1, the evidence favours the null hypothesis (the two population variances are equal). But if F is much larger than 1, then the evidence is against the null hypothesis, and we can infer that possibly the population variances differ to a large extent.
+The fundamental technique is a partitioning of the total sum of squares SS into components related to the effects used in the model. For example, the model for a simplified ANOVA with one type of treatment at different levels.
 
+{\displaystyle SS_{\text{Total}}=SS_{\text{Error}}+SS_{\text{Treatments}}} SS_\text{Total} = SS_\text{Error} + SS_\text{Treatments}
+The number of degrees of freedom DF can be partitioned in a similar way: one of these components (that for error) specifies a chi-squared distribution which describes the associated sum of squares, while the same is true for "treatments" if there is no treatment effect.
 
-
-
-
-
-P - Value - A p-value helps you determine the significance of your results. The calculated value of the F-test with its associated p-value is used to infer whether one has to accept or reject a null hypothesis.
-
-A small p-value (typically ≤ 0.05) indicates strong evidence against the null hypothesis, so you reject the null hypothesis.
-A large p-value (> 0.05) indicates weak evidence against the null hypothesis, so you fail to reject the null hypothesis.
-p-values very close to the cutoff (0.05) are considered to be marginal (could go either way).
-Degrees of Freedom - The number of degrees of freedom is the number of values in the final calculation of a statistic that are free to vary. The number of independent ways by which a dynamic system can move, without violating any constraint imposed on it, is called number of degrees of freedom. In other words, the number of degrees of freedom can be defined as the minimum number of independent coordinates that can specify the position of the system completely. Estimates of statistical parameters can be based upon different amounts of information or data. The number of independent pieces of information that go into the estimate of a parameter are called the degrees of freedom. In general, the degrees of freedom of an estimate of a parameter are equal to the number of independent scores that go into the estimate minus the number of parameters used as intermediate steps in the estimation of the parameter itself (i.e. the sample variance has N-1 degrees of freedom, since it is computed from N random scores minus the only 1 parameter estimated as intermediate step, which is the sample mean).
-
+{\displaystyle DF_{\text{Total}}=DF_{\text{Error}}+DF_{\text{Treatments}}} DF_\text{Total} = DF_\text{Error} + DF_\text{Treatments}
