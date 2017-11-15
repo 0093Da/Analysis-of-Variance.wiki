@@ -55,6 +55,8 @@ n = Total number of values.
 
 Normal Distribution - The normal distribution is defined by the Normal equation :
 
+![](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAznAAAAJDAwNjUxYzBiLTNkYTEtNGMxYi05NDkyLTU2MDBjODk5MTVmMQ.png)
+
 Normal equation - The value of the random variable Y is:
 
 
