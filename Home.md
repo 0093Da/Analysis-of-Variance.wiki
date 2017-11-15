@@ -39,7 +39,7 @@ Ronald Fisher in 1921 published first application of the analysis of variance. A
 
 **4. Algorithm With Mathematical Notations & Diagrams** 
 
-**Variance **
+**Variance**
 
  Variance gives a measure of how the data distributes itself about the mean or expected value.
 
@@ -70,11 +70,16 @@ The calculations of ANOVA can be characterized as computing a number of means an
 
 **Partitioning of the sum of squares**
 
-ANOVA uses traditional standardized terminology. The definitional equation of sample variance is {\displaystyle s^{2}=\textstyle {\frac {1}{n-1}}\sum (y_{i}-{\bar {y}})^{2}} s^2=\textstyle\frac{1}{n-1}\sum(y_i-\bar{y})^2, where the divisor is called the degrees of freedom (DF), the summation is called the sum of squares (SS), the result is called the mean square (MS) and the squared terms are deviations from the sample mean. ANOVA estimates 3 sample variances: a total variance based on all the observation deviations from the grand mean, an error variance based on all the observation deviations from their appropriate treatment means, and a treatment variance. The treatment variance is based on the deviations of treatment means from the grand mean, the result being multiplied by the number of observations in each treatment to account for the difference between the variance of observations and the variance of means.
+ANOVA uses traditional standardized terminology. The definition equation of sample variance is 
+
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/33c50972d063f3b4b311d216c53b67a376a3be57)
+
+, where the divisor is called the degrees of freedom (DF), the summation is called the sum of squares (SS), the result is called the mean square (MS) and the squared terms are deviations from the sample mean. ANOVA estimates 3 sample variances: a total variance based on all the observation deviations from the grand mean, an error variance based on all the observation deviations from their appropriate treatment means, and a treatment variance. The treatment variance is based on the deviations of treatment means from the grand mean, the result being multiplied by the number of observations in each treatment to account for the difference between the variance of observations and the variance of means.
 
 The fundamental technique is a partitioning of the total sum of squares SS into components related to the effects used in the model. For example, the model for a simplified ANOVA with one type of treatment at different levels.
 
-{\displaystyle SS_{\text{Total}}=SS_{\text{Error}}+SS_{\text{Treatments}}} SS_\text{Total} = SS_\text{Error} + SS_\text{Treatments}
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/8c14dce05d2630d72f059194ebb5ee4313076460)
+
 The number of degrees of freedom DF can be partitioned in a similar way: one of these components (that for error) specifies a chi-squared distribution which describes the associated sum of squares, while the same is true for "treatments" if there is no treatment effect.
 
-{\displaystyle DF_{\text{Total}}=DF_{\text{Error}}+DF_{\text{Treatments}}} DF_\text{Total} = DF_\text{Error} + DF_\text{Treatments}
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/15f1d15917c292f1222c03d0684fda8d075c2c77)
