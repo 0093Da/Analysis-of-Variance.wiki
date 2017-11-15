@@ -83,3 +83,18 @@ The fundamental technique is a partitioning of the total sum of squares SS into 
 The number of degrees of freedom DF can be partitioned in a similar way: one of these components (that for error) specifies a chi-squared distribution which describes the associated sum of squares, while the same is true for "treatments" if there is no treatment effect.
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/15f1d15917c292f1222c03d0684fda8d075c2c77)
+
+**The F-test**
+
+The F-test is used for comparing the factors of the total deviation. For example, in one-way, or single-factor ANOVA, statistical significance is tested for by comparing the F test statistic
+
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/0ade25bf617936071e81b18854b055fe70b3aea2)
+
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/12ace46c6898830709e4c0940817597d6d0119b0)
+
+where MS is mean square,I = number of treatments and ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1972fb23b45426057388210f0927fb46d6ff64ca)= total number of cases
+
+to the F-distribution with {\displaystyle I-1} I - 1, {\displaystyle n_{T}-I} n_T - I degrees of freedom. Using the F-distribution is a natural candidate because the test statistic is the ratio of two scaled sums of squares each of which follows a scaled chi-squared distribution.
+
+The expected value of F is {\displaystyle 1+{n\sigma _{\text{Treatment}}^{2}}/{\sigma _{\text{Error}}^{2}}} 1 + {n \sigma^2_\text{Treatment}} / 
+{\sigma^2_\text{Error}} (where n is the treatment sample size) which is 1 for no treatment effect. As values of F increase above 1, the evidence is increasingly inconsistent with the null hypothesis. Two apparent experimental methods of increasing F are increasing the sample size and reducing the error variance by tight experimental controls.
