@@ -2,7 +2,7 @@ Welcome to the Analysis-of-Variance wiki!
 
 1. **ABSTRACT**
 
-Exploratory and Confirmatory data analysis has an extremely important method that is Analysis of variance (ANOVA). It contains a statistical test of whether or not the means of several groups are equal, and therefore generalizes the t-test to more than two groups. ANOVA is used in many ways. Its use depends on the research design. Commonly, researchers are using ANOVA in three ways: one-way ANOVA, two-way ANOVA and N-way Multivariate ANOVA. So in this section different types of ANOVA , there application are discussed.
+Exploratory and Confirmatory data analysis has an extremely important method that is Analysis of variance (ANOVA). It contains a statistical test of whether or not the means of several groups are equal, and therefore generalizes the t-test to more than two groups.Commonly, researchers are using ANOVA in three ways: one-way ANOVA, two-way ANOVA and N-way Multivariate ANOVA. So in this section different types of ANOVA , there application are discussed.
 
 2 **INTRODUCTION**
 
@@ -105,16 +105,19 @@ There are two methods of concluding the ANOVA hypothesis test, both of which pro
 
 The ANOVA F-test is known to be nearly optimal in the sense of minimizing false negative errors for a fixed rate of false positive errors (i.e. maximizing power for a fixed significance level).
 
-5.** Example problem with the solution **
+5.**Example problem with the solution**
 
-ANOVA is considered to be a special case of linear regression. which in turn is a special case of the general linear model.All consider the observations to be the sum of a model (fit) and a residual (error) to be minimized.
+ANOVA is considered to be a special case of linear regression. which in turn is a special case of the general linear model.All consider the observations to be the sum of a model (fit) and a residual (error) to be minimized.We can consider the 2-way interaction example where we assume that the first factor has 2 levels and the second factor has 3 levels.
 
-The Kruskal–Wallis test and the Friedman test are nonparametric tests, which do not rely on an assumption of normality.Connection to linear regression is explained as follows:
-connection between multi-way ANOVA and linear regression. Linearly re-order the data so that ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/4972c293a203ef44247bcdc01bc77d6df0e21719) observation is associated with a response ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/dfd980bd28882b4d8cd3a2615dadf66eff4af64b) where ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/ef45a3e38168411ee8b7b62cbcd60ee6d2946b65) denotes the different factors and ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/47136aad860d145f75f3eed3022df827cee94d7a) is the total number of factors. In one-way ANOVA ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/3f9cd3a9b87af7f457ce808ce2020f4af99d543d) and in two-way ANOVA ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/4a46dbc619c25f03bb05880f1c44bdcf0753d52d). Furthermore, we assume the ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/4b65aea2de26be927d9e8b2388b4da2e22caf405) factor has ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/5468195bb8c7d158a80efe38ceadcdb2b8fe4d4e) levels. Now, we can one-hot encode the factors into the ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/9aef47053d212430735bf958f96904550c5c9d6d)dimensional vector ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d142b4083872eb72f81c1e20fd2c91d02b4a9838).
+Define ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/6240a76a2092902c5f04b31c60b8ff185eec3310) if ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1948a4549000943bbe4ae7ce88ba29a5b1fb1bfb) and  if {\displaystyle Z_{k,2}=i} {\displaystyle Z_{k,2}=i}, i.e. {\displaystyle a} a is the one-hot encoding of the first factor and {\displaystyle b} b is the one-hot encoding of the second factor.
 
-The one-hot encoding function {\displaystyle g_{b}:I_{b}\mapsto \{0,1\}^{I_{b}}} {\displaystyle g_{b}:I_{b}\mapsto \{0,1\}^{I_{b}}} is defined such that the {\displaystyle i^{th}} i^{th} entry of {\displaystyle g_{b}(Z_{k,b})} {\displaystyle g_{b}(Z_{k,b})} is
+With that,
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/9b0fb1da30e53e31a5462b3d096076dada5f8295)
 
-{\displaystyle g_{b}(Z_{k,b})_{i}={\begin{cases}1&{\text{if }}i=Z_{k,b}\\0&{\text{otherwise}}\end{cases}}} {\displaystyle g_{b}(Z_{k,b})_{i}={\begin{cases}1&{\text{if }}i=Z_{k,b}\\0&{\text{otherwise}}\end{cases}}}
-The vector {\displaystyle v_{k}} v_{k} is the concatenation of all of the above vectors for all {\displaystyle b} b. Thus, {\displaystyle v_{k}=[g_{1}(Z_{k,1}),g_{2}(Z_{k,2}),\ldots ,g_{B}(Z_{k,B})]} {\displaystyle v_{k}=[g_{1}(Z_{k,1}),g_{2}(Z_{k,2}),\ldots ,g_{B}(Z_{k,B})]}. In order to obtain a fully general {\displaystyle B} B-way interaction ANOVA we must also concatenate every additional interaction term in the vector {\displaystyle v_{k}} v_{k} and then add an intercept term. Let that vector be {\displaystyle x_{k}} x_{k}.
-With this notation in place, we now have the exact connection with linear regression. We simply regress response {\displaystyle y_{k}} y_{k} against the vector {\displaystyle X_{k}} X_{k}. However, there is a concern about identifiability. In order to overcome such issues we assume that the sum of the parameters within each set of interactions is equal to zero. From here, one can use F-statistics or other methods to determine the relevance of the individual factors.
+where the last term is an intercept term. For a more concrete example suppose that
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/deacd9a80d03305b59c1c4480d824ed25eb80ae9)
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/deacd9a80d03305b59c1c4480d824ed25eb80ae9)
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/deacd9a80d03305b59c1c4480d824ed25eb80ae9)
+Then,
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/71b98d7ab058cee5179fa785b602b7b6a44ff624)
 
