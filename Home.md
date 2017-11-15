@@ -109,15 +109,14 @@ The ANOVA F-test is known to be nearly optimal in the sense of minimizing false 
 
 ANOVA is considered to be a special case of linear regression. which in turn is a special case of the general linear model.All consider the observations to be the sum of a model (fit) and a residual (error) to be minimized.We can consider the 2-way interaction example where we assume that the first factor has 2 levels and the second factor has 3 levels.
 
-Define ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/6240a76a2092902c5f04b31c60b8ff185eec3310) if ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1948a4549000943bbe4ae7ce88ba29a5b1fb1bfb) and  if {\displaystyle Z_{k,2}=i} {\displaystyle Z_{k,2}=i}, i.e. {\displaystyle a} a is the one-hot encoding of the first factor and {\displaystyle b} b is the one-hot encoding of the second factor.
+Define ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/6240a76a2092902c5f04b31c60b8ff185eec3310) if ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1948a4549000943bbe4ae7ce88ba29a5b1fb1bfb) and  if ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/e9be70edf0d554ce09ecff0b8c16e5a53a9c606a), i.e. {\displaystyle a} a is the one-hot encoding of the first factor and {\displaystyle b} b is the one-hot encoding of the second factor.
 
 With that,
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/9b0fb1da30e53e31a5462b3d096076dada5f8295)
 
 where the last term is an intercept term. For a more concrete example suppose that
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/deacd9a80d03305b59c1c4480d824ed25eb80ae9)
-![](https://wikimedia.org/api/rest_v1/media/math/render/svg/deacd9a80d03305b59c1c4480d824ed25eb80ae9)
-![](https://wikimedia.org/api/rest_v1/media/math/render/svg/deacd9a80d03305b59c1c4480d824ed25eb80ae9)
+
 Then,
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/71b98d7ab058cee5179fa785b602b7b6a44ff624)
 
