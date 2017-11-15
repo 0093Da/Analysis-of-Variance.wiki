@@ -94,7 +94,15 @@ The F-test is used for comparing the factors of the total deviation. For example
 
 where MS is mean square,![](https://wikimedia.org/api/rest_v1/media/math/render/svg/535ea7fc4134a31cbe2251d9d3511374bc41be9f) = number of treatments and ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1972fb23b45426057388210f0927fb46d6ff64ca)= total number of cases
 
-to the F-distribution with {\displaystyle I-1} I - 1, {\displaystyle n_{T}-I} n_T - I degrees of freedom. Using the F-distribution is a natural candidate because the test statistic is the ratio of two scaled sums of squares each of which follows a scaled chi-squared distribution.
+to the F-distribution with ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/223af0e915179ab1ee23d7c85a34b76f6d5bf071) , ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/8504189094a94b413c98f05b20738611c1a019b5)degrees of freedom. Using the F-distribution is a natural candidate because the test statistic is the ratio of two scaled sums of squares each of which follows a scaled chi-squared distribution.
 
-The expected value of F is {\displaystyle 1+{n\sigma _{\text{Treatment}}^{2}}/{\sigma _{\text{Error}}^{2}}} 1 + {n \sigma^2_\text{Treatment}} / 
-{\sigma^2_\text{Error}} (where n is the treatment sample size) which is 1 for no treatment effect. As values of F increase above 1, the evidence is increasingly inconsistent with the null hypothesis. Two apparent experimental methods of increasing F are increasing the sample size and reducing the error variance by tight experimental controls.
+The expected value of F is ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1213400260b18cf5a8c6b2216543e1bcdea72849) which is 1 for no treatment effect. As values of F increase above 1, the evidence is increasingly inconsistent with the null hypothesis. Two apparent experimental methods of increasing F are increasing the sample size and reducing the error variance by tight experimental controls.
+
+There are two methods of concluding the ANOVA hypothesis test, both of which produce the same result:
+
+1. The textbook method is to compare the observed value of F with the critical value of F determined from tables. The critical value of F is a function of the degrees of freedom of the numerator and the denominator and the significance level (α). If F ≥ FCritical, the null hypothesis is rejected.
+2. The computer method calculates the probability (p-value) of a value of F greater than or equal to the observed value. The null hypothesis is rejected if this probability is less than or equal to the significance level (α).
+
+The ANOVA F-test is known to be nearly optimal in the sense of minimizing false negative errors for a fixed rate of false positive errors (i.e. maximizing power for a fixed significance level).
+
+5.** Example problem with the solution **
