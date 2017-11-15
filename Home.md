@@ -40,6 +40,7 @@ Ronald Fisher in 1921 published first application of the analysis of variance. A
 **4. Algorithm With Mathematical Notations & Diagrams** 
 
 Variance - Variance gives a measure of how the data distributes itself about the mean or expected value.
+
 ![](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAA0-AAAAJDgzOGM0ZGE5LWVkYmItNGIyZS1hNDQ2LWZmMmZhMzExODA3ZQ.png)
 
 Where,
