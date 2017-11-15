@@ -92,7 +92,7 @@ The F-test is used for comparing the factors of the total deviation. For example
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/12ace46c6898830709e4c0940817597d6d0119b0)
 
-where MS is mean square,I = number of treatments and ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1972fb23b45426057388210f0927fb46d6ff64ca)= total number of cases
+where MS is mean square,![](https://wikimedia.org/api/rest_v1/media/math/render/svg/535ea7fc4134a31cbe2251d9d3511374bc41be9f) = number of treatments and ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1972fb23b45426057388210f0927fb46d6ff64ca)= total number of cases
 
 to the F-distribution with {\displaystyle I-1} I - 1, {\displaystyle n_{T}-I} n_T - I degrees of freedom. Using the F-distribution is a natural candidate because the test statistic is the ratio of two scaled sums of squares each of which follows a scaled chi-squared distribution.
 
