@@ -148,7 +148,9 @@ Some popular designs use the following types of ANOVA:
 
 * Repeated measures ANOVA is used when the same subjects are used for each treatment (e.g., in a longitudinal study).
 
-* Multivariate analysis of variance (MANOVA) is used when there is more than one response variabHere is the link to understand how F-test is calculated https://www.youtube.com/watch?v=-yQb_ZJnFXw.
+* Multivariate analysis of variance (MANOVA) is used when there is more than one response variable.
+
+Here is the link to understand how F-test is calculated https://www.youtube.com/watch?v=-yQb_ZJnFXw.
 
 # **LANDMARK RESEARCH PAPER**
 
