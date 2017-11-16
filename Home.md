@@ -28,13 +28,9 @@ Classical ANOVA for balanced data does three things at once:
 In short, ANOVA is a statistical tool used in several ways to develop and confirm an explanation for the observed data.The terminology of ANOVA is largely from the statistical design of experiments. ANOVA is the synthesis of several ideas and it is used for multiple purposes.It is computationally elegant and relatively robust against violations of its assumptions.
 ANOVA provides industrial strength (multiple sample comparison) statistical analysis.It has been adapted to the analysis of a variety of experimental designs.
 
-**Procedure** 
-
-To apply an ANOVA,you have to first sets up the null and alternative hypothesis. The null hypothesis assumes that there is no significant difference between the groups. The alternative hypothesis assumes that there is a significant difference between the groups. After cleaning the data, you must test the above assumptions and see if the data meets them. They must then do the necessary calculation and calculate the F-ratio. Simply look at the p value against the established alpha. Accordingly, we reject the null hypothesis or we fail to reject the null hypothesis. Rejecting the null hypothesis, we will conclude that the mean of the groups are not equal.
-
 **3. History/evolution of the approach with related work**
 
-Previously used approaches include hypothesis testing, the partitioning of sums of squares, experimental techniques and the additive model than in the 20th century Analysis of variance was recognized. Ronald Fisher introduced the term variance and proposed its formal analysis in a 1918 article, "The Correlation Between Relatives on the Supposition of Mendelian Inheritance".In 1770 hypothesis testing was performed by Laplace. Laplace and Gauss circa developed least-squares method in 1800 provided an improved method of combining observations .It also initiated much study of the contributions to sums of squares. Laplace soon knew how to estimate a variance from a residual (rather than a total) sum of squares.By 1827 Laplace was using least squares methods to address ANOVA problems regarding measurements of atmospheric tides. Before 1800 astronomers had isolated observational errors resulting from reaction times (the "personal equation") and had developed methods of reducing the errors.The experimental methods used in the study of the personal equation were later accepted by the emerging field of psychology which developed strong (full factorial) experimental methods to which randomization and blinding were soon added. An eloquent non-mathematical explanation of the additive effects model was available in 1885.
+Previously used approaches include hypothesis testing, the partitioning of sums of squares, experimental techniques and the additive model than in the 20th century Analysis of variance was recognized. Ronald Fisher introduced the term variance and proposed its formal analysis in a 1918 article, "The Correlation Between Relatives on the Supposition of Mendelian Inheritance".In 1770 hypothesis testing was performed by Laplace. Laplace and Gauss circa developed least-squares method in 1800 provided an improved method of combining observations .It also initiated much study of the contributions to sums of squares. Laplace soon knew how to estimate a variance from a residual (rather than a total) sum of squares.By 1827 Laplace was using least squares methods to address ANOVA problems regarding measurements of atmospheric tides
 Ronald Fisher in 1921 published first application of the analysis of variance. Analysis of variance became widely known after being included in Fisher's 1925 book Statistical Methods for Research Workers.Randomization models were developed by several researchers on the basis of this. The first was published in Polish by Jerzy Neyman in 1923.One of the attributes of ANOVA which ensured its early popularity was computational elegance. The structure of the additive model allows solution for the additive coefficients by simple algebra rather than by matrix calculations. In the era of mechanical calculators this simplicity was critical. The determination of statistical significance also required access to tables of the F function which were supplied by early statistics texts.
 
 **4. Algorithm With Mathematical Notations & Diagrams** 
@@ -64,6 +60,10 @@ The normal distribution is defined by the Normal equation.Normal equation - The 
 
 where X is a normal random variable, μ is the mean, σ is the standard deviation, π is approximately 3.14159, and e is approximately 2.71828.The random variable X in the normal equation is called the normal random variable. The normal equation is the probability density function for the normal distribution.
 
+**Procedure** 
+
+To apply an ANOVA,you have to first sets up the null and alternative hypothesis. The null hypothesis assumes that there is no significant difference between the groups. The alternative hypothesis assumes that there is a significant difference between the groups. After cleaning the data, you must test the above assumptions and see if the data meets them. They must then do the necessary calculation and calculate the F-ratio. Simply look at the p value against the established alpha. Accordingly, we reject the null hypothesis or we fail to reject the null hypothesis. Rejecting the null hypothesis, we will conclude that the mean of the groups are not equal.
+
 **LOGIC**
 
 The calculations of ANOVA can be characterized as computing a number of means and variances, dividing two variances and comparing the ratio to a handbook value to determine statistical significance. Calculating a treatment effect is then trivial, "the effect of any treatment is estimated by taking the difference between the mean of the observations which receive the treatment and the general mean"
@@ -74,8 +74,8 @@ ANOVA uses traditional standardized terminology. The definition equation of samp
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/33c50972d063f3b4b311d216c53b67a376a3be57)
 
-, where the divisor is called the degrees of freedom (DF), the summation is called the sum of squares (SS), the result is called the mean square (MS) and the squared terms are deviations from the sample mean. ANOVA estimates 3 sample variances: a total variance based on all the observation deviations from the grand mean, an error variance based on all the observation deviations from their appropriate treatment means, and a treatment variance. The treatment variance is based on the deviations of treatment means from the grand mean, the result being multiplied by the number of observations in each treatment to account for the difference between the variance of observations and the variance of means.
-
+, where the divisor is called the degrees of freedom (DF), the summation is called the sum of squares (SS), the result is called the mean square (MS) and the squared terms are deviations from the sample mean.
+ANOVA estimates 3 sample variances: a total variance based on all the observation deviations from the grand mean, an error variance based on all the observation deviations from their appropriate treatment means, and a treatment variance.
 The fundamental technique is a partitioning of the total sum of squares SS into components related to the effects used in the model. For example, the model for a simplified ANOVA with one type of treatment at different levels.
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/8c14dce05d2630d72f059194ebb5ee4313076460)
@@ -128,6 +128,18 @@ Then,
 **8. Landmark research papers in the topic**
 
 **9. Resources** 
+
+1. http://www.southampton.ac.uk/~cpd/anovas/datasets/index.htm
+
+2. https://web.archive.org/web/20150405053021/http://biostat.katerynakon.in.ua/en/multiplegroups/anova.html
+
+3. http://wiki.stat.ucla.edu/socr/index.php/AP_Statistics_Curriculum_2007_ANOVA_1Way
+
+4. https://www.youtube.com/watch?v=0Vj2V2qRU10
+
+5. https://www.youtube.com/watch?v=ITf4vHhyGpc
+
+6. Lentner, Marvin; Thomas Bishop (1993). Experimental design and analysis (Second ed.). P.O. Box 884, Blacksburg, VA 24063: Valley Book Company
 
 **10. References**
 
