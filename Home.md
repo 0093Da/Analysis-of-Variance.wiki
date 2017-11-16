@@ -51,15 +51,6 @@ x̄ = Mean of the data
 
 n = Total number of values.
 
-**Normal Distribution** 
-
-The normal distribution is defined by the Normal equation.Normal equation - The value of the random variable Y is:
-
-![](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAznAAAAJDAwNjUxYzBiLTNkYTEtNGMxYi05NDkyLTU2MDBjODk5MTVmMQ.png)
-
-
-where X is a normal random variable, μ is the mean, σ is the standard deviation, π is approximately 3.14159, and e is approximately 2.71828.The random variable X in the normal equation is called the normal random variable. The normal equation is the probability density function for the normal distribution.
-
 **Procedure** 
 
 To apply an ANOVA,you have to first sets up the null and alternative hypothesis. The null hypothesis assumes that there is no significant difference between the groups. The alternative hypothesis assumes that there is a significant difference between the groups. After cleaning the data, you must test the above assumptions and see if the data meets them. They must then do the necessary calculation and calculate the F-ratio. Simply look at the p value against the established alpha. Accordingly, we reject the null hypothesis or we fail to reject the null hypothesis. Rejecting the null hypothesis, we will conclude that the mean of the groups are not equal.
@@ -121,7 +112,7 @@ where the last term is an intercept term. For a more concrete example suppose th
 Then,
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/71b98d7ab058cee5179fa785b602b7b6a44ff624)
 
-Significance level 0.05 in comparison of two groups (A and B) indicates that the possibility of taking true hypothesis is 95% and taking wrong hypothesis is 5%. When we do paired comparison of three groups (A with B, B with C and A with C), the possibility of such mistake would be:
+**Example**- Significance level 0.05 in comparison of two groups (A and B) indicates that the possibility of taking true hypothesis is 95% and taking wrong hypothesis is 5%. When we do paired comparison of three groups (A with B, B with C and A with C), the possibility of such mistake would be:
 
 1-(0.95×0.95×0.95) = 14.3%.
 
@@ -132,9 +123,16 @@ If we have four groups (A, B, C and D), to compare all them we would do six comp
 With increasing the number of paired comparison in multiple groups the probability of accepting wrong statistical hypothesis dramatically increases
 
 **6. Applications**
+
 ANOVA has following applications:
+
 1. Practical Applications of Statistics in the Social Science .For this one practical Research Question is that Confidence in the police is tested doing Bivariate analysis on ANOVA
-In the following link its explanation is given in details https://www.southampton.ac.uk/passs/confidence_in_the_police/bivariate_analysis/anova.page
+In the following link its explanation is given in detail https://www.southampton.ac.uk/passs/confidence_in_the_police/bivariate_analysis/anova.page
+
+2. The application of analysis of variance (ANOVA) to different experimental designs in optometry, Ophthalmic and Physiological Optics is also one of its application. This paper can be referred for this _Armstrong, Richard A., Frank Eperjesi, and Bernard Gilmartin. "The application of analysis of variance (ANOVA) to different experimental designs in optometry." Ophthalmic and Physiological Optics 22.3 (2002): 248-256._
+
+3. Statistical technique one-way ANOVA can be used in many engineering and manufacturing applications and presents its application. This technique is intended to analyze variability in data in order to infer the inequality among population means. The application data were analyzed using computer program MATLAB that performs these calculations are explained in this paper _ Ostertagová, Eva, and Oskar Ostertag. "Methodology and application of oneway ANOVA." American Journal of Mechanical Engineering 1.7 (2013): 256-261._
+
 
 **7. Discussion**
 Here is the link to understand how F-test is calculated https://www.youtube.com/watch?v=-yQb_ZJnFXw.
