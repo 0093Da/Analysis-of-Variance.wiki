@@ -4,19 +4,19 @@ Welcome to the Analysis-of-Variance wiki!
 
 Exploratory and Confirmatory data analysis has an extremely important method that is Analysis of variance (ANOVA). It contains a statistical test of whether or not the means of several groups are equal, and therefore generalizes the t-test to more than two groups.Commonly, researchers are using ANOVA in three ways: one-way ANOVA, two-way ANOVA and N-way Multivariate ANOVA. So in this section different types of ANOVA , there application are discussed.
 
-2. **INTRODUCTION**
+# 2. **INTRODUCTION**
 
 ANOVA is a collection of statistical models used to analyze the differences among group means and their associated procedures (such as "variation" among and between groups) developed by statistician and evolutionary biologist Ronald Fisher. ANOVA provides a statistical test of whether or not the means of several groups are equal, and therefore generalizes the t-test to more than two groups.In the ANOVA setting, the observed variance in a particular variable is partitioned into components attributable to different sources of variation. For testing three or more means (groups or variables) for statistical significance ANOVAs are useful. It is conceptually similar to multiple two-sample t-tests, but is less conservative (results in less type I error) and is therefore suited to a wide range of practical problems. ANOVA are commonly used in three ways: one-way ANOVA, two-way ANOVA and N-way Multivariate ANOVA. There explanation is given below:
 
-**One-Way**
+## **One-Way**
 
 when comparison is done on the basis of one factor i.e., independent variable for more than two groups, than this is called as one way ANOVA. For example, it is used if a manufacturing company wants to compare the productivity of three or more employees based on working hours. This is called one way ANOVA.
 
-**Two-Way**
+## **Two-Way**
 
 when comparison is done on the basis of two factors i.e., 2 independent variables then it said to be two way (Factorial) ANOVA. For example, based on the working hours and working conditions, if a company wants to compare employee productivity, it can do that through two way ANOVA. Two-way ANOVA can be used to see the effect of one of the factors after controlling for the other, or it can be used to see the interaction between the two factors. 
 
-**N-Way ANOVA**
+## **N-Way ANOVA**
 
 When the comparison is purely based on factors, then it said to be n-way ANOVA. For example, in productivity measurement if a company takes all the factors for productivity measurement, then it is said to be n-way ANOVA.
 
@@ -28,14 +28,14 @@ Classical ANOVA for balanced data does three things at once:
 In short, ANOVA is a statistical tool used in several ways to develop and confirm an explanation for the observed data.The terminology of ANOVA is largely from the statistical design of experiments. ANOVA is the synthesis of several ideas and it is used for multiple purposes.It is computationally elegant and relatively robust against violations of its assumptions.
 ANOVA provides industrial strength (multiple sample comparison) statistical analysis.It has been adapted to the analysis of a variety of experimental designs.
 
-**3. History/evolution of the approach with related work**
+# **3. HISTORY**
 
 Previously used approaches include hypothesis testing, the partitioning of sums of squares, experimental techniques and the additive model than in the 20th century Analysis of variance was recognized. Ronald Fisher introduced the term variance and proposed its formal analysis in a 1918 article, "The Correlation Between Relatives on the Supposition of Mendelian Inheritance".In 1770 hypothesis testing was performed by Laplace. Laplace and Gauss circa developed least-squares method in 1800 provided an improved method of combining observations .It also initiated much study of the contributions to sums of squares. Laplace soon knew how to estimate a variance from a residual (rather than a total) sum of squares.By 1827 Laplace was using least squares methods to address ANOVA problems regarding measurements of atmospheric tides
 Ronald Fisher in 1921 published first application of the analysis of variance. Analysis of variance became widely known after being included in Fisher's 1925 book Statistical Methods for Research Workers.Randomization models were developed by several researchers on the basis of this. The first was published in Polish by Jerzy Neyman in 1923.One of the attributes of ANOVA which ensured its early popularity was computational elegance. The structure of the additive model allows solution for the additive coefficients by simple algebra rather than by matrix calculations. In the era of mechanical calculators this simplicity was critical. The determination of statistical significance also required access to tables of the F function which were supplied by early statistics texts.
 
-**4. Algorithm With Mathematical Notations & Diagrams** 
+# **4. ALGORITHM ** 
 
-**Variance**
+## **Variance**
 
  Variance gives a measure of how the data distributes itself about the mean or expected value.
 
@@ -51,15 +51,15 @@ x̄ = Mean of the data
 
 n = Total number of values.
 
-**Procedure** 
+## **Procedure** 
 
 To apply an ANOVA,you have to first sets up the null and alternative hypothesis. The null hypothesis assumes that there is no significant difference between the groups. The alternative hypothesis assumes that there is a significant difference between the groups. After cleaning the data, you must test the above assumptions and see if the data meets them. They must then do the necessary calculation and calculate the F-ratio. Simply look at the p value against the established alpha. Accordingly, we reject the null hypothesis or we fail to reject the null hypothesis. Rejecting the null hypothesis, we will conclude that the mean of the groups are not equal.
 
-**LOGIC**
+## **Logic**
 
 The calculations of ANOVA can be characterized as computing a number of means and variances, dividing two variances and comparing the ratio to a handbook value to determine statistical significance. Calculating a treatment effect is then trivial, "the effect of any treatment is estimated by taking the difference between the mean of the observations which receive the treatment and the general mean"
 
-**Partitioning of the sum of squares**
+## **Partitioning of the Sum of Squares**
 
 ANOVA uses traditional standardized terminology. The definition equation of sample variance is 
 
@@ -75,7 +75,7 @@ The number of degrees of freedom DF can be partitioned in a similar way: one of 
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/15f1d15917c292f1222c03d0684fda8d075c2c77)
 
-**The F-test**
+## **The F-test**
 
 The F-test is used for comparing the factors of the total deviation. For example, in one-way, or single-factor ANOVA, statistical significance is tested for by comparing the F test statistic
 
@@ -96,7 +96,7 @@ There are two methods of concluding the ANOVA hypothesis test, both of which pro
 
 The ANOVA F-test is known to be nearly optimal in the sense of minimizing false negative errors for a fixed rate of false positive errors (i.e. maximizing power for a fixed significance level).
 
-5.**Example problem with the solution**
+# 5.**EXAMPLE**
 
 ANOVA is considered to be a special case of linear regression. which in turn is a special case of the general linear model.All consider the observations to be the sum of a model (fit) and a residual (error) to be minimized.We can consider the 2-way interaction example where we assume that the first factor has 2 levels and the second factor has 3 levels.
 
@@ -112,7 +112,8 @@ where the last term is an intercept term. For a more concrete example suppose th
 Then,
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/71b98d7ab058cee5179fa785b602b7b6a44ff624)
 
-**Example**- Significance level 0.05 in comparison of two groups (A and B) indicates that the possibility of taking true hypothesis is 95% and taking wrong hypothesis is 5%. When we do paired comparison of three groups (A with B, B with C and A with C), the possibility of such mistake would be:
+### **Example**
+Significance level 0.05 in comparison of two groups (A and B) indicates that the possibility of taking true hypothesis is 95% and taking wrong hypothesis is 5%. When we do paired comparison of three groups (A with B, B with C and A with C), the possibility of such mistake would be:
 
 1-(0.95×0.95×0.95) = 14.3%.
 
@@ -122,24 +123,26 @@ If we have four groups (A, B, C and D), to compare all them we would do six comp
 
 With increasing the number of paired comparison in multiple groups the probability of accepting wrong statistical hypothesis dramatically increases
 
-**6. Applications**
+# **6. APPLICATIONS**
 
 ANOVA has following applications:
 
 1. Practical Applications of Statistics in the Social Science .For this one practical Research Question is that Confidence in the police is tested doing Bivariate analysis on ANOVA
 In the following link its explanation is given in detail https://www.southampton.ac.uk/passs/confidence_in_the_police/bivariate_analysis/anova.page
 
-2. The application of analysis of variance (ANOVA) to different experimental designs in optometry, Ophthalmic and Physiological Optics is also one of its application. This paper can be referred for this _Armstrong, Richard A., Frank Eperjesi, and Bernard Gilmartin. "The application of analysis of variance (ANOVA) to different experimental designs in optometry." Ophthalmic and Physiological Optics 22.3 (2002): 248-256._
+2. The application of analysis of variance (ANOVA) to different experimental designs in optometry, Ophthalmic and Physiological Optics is also one of its application. This paper can be referred for this
+###  _Armstrong, Richard A., Frank Eperjesi, and Bernard Gilmartin. "The application of analysis of variance (ANOVA) to different experimental designs in optometry." Ophthalmic and Physiological Optics 22.3 (2002): 248-256._
 
-3. Statistical technique one-way ANOVA can be used in many engineering and manufacturing applications and presents its application. This technique is intended to analyze variability in data in order to infer the inequality among population means. The application data were analyzed using computer program MATLAB that performs these calculations are explained in this paper _ Ostertagová, Eva, and Oskar Ostertag. "Methodology and application of oneway ANOVA." American Journal of Mechanical Engineering 1.7 (2013): 256-261._
+3. Statistical technique one-way ANOVA can be used in many engineering and manufacturing applications and presents its application. This technique is intended to analyze variability in data in order to infer the inequality among population means. The application data were analyzed using computer program MATLAB that performs these calculations are explained in this paper 
+### _ Ostertagová, Eva, and Oskar Ostertag. "Methodology and application of oneway ANOVA." American Journal of Mechanical Engineering 1.7 (2013): 256-261._
 
 
-**7. Discussion**
+# **7. DISCUSSION**
 Here is the link to understand how F-test is calculated https://www.youtube.com/watch?v=-yQb_ZJnFXw.
 
-**8. Landmark research papers in the topic**
+# **8. LANDMARK RESEARCH PAPER**
 
-**9. Resources** 
+# **9. RESOURCES** 
 
 1. http://www.southampton.ac.uk/~cpd/anovas/datasets/index.htm
 
@@ -156,7 +159,7 @@ Here is the link to understand how F-test is calculated https://www.youtube.com/
 7. https://www.youtube.com/watch?v=7vLp8MDwgcE&t=183s
 
 
-**10. References**
+# **10. REFERENCES**
 
 1.https://en.wikipedia.org/wiki/Analysis_of_variance
 
