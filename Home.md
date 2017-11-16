@@ -112,7 +112,8 @@ where the last term is an intercept term. For a more concrete example suppose th
 Then,
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/71b98d7ab058cee5179fa785b602b7b6a44ff624)
 
-### **Eg. 1** Significance level 0.05 in comparison of two groups (A and B) indicates that the possibility of taking true hypothesis is 95% and taking wrong hypothesis is 5%. When we do paired comparison of three groups (A with B, B with C and A with C), the possibility of such mistake would be:
+### **Eg. 1** 
+Significance level 0.05 in comparison of two groups (A and B) indicates that the possibility of taking true hypothesis is 95% and taking wrong hypothesis is 5%. When we do paired comparison of three groups (A with B, B with C and A with C), the possibility of such mistake would be:
 
 1-(0.95×0.95×0.95) = 14.3%.
 
@@ -137,7 +138,17 @@ _ Ostertagová, Eva, and Oskar Ostertag. "Methodology and application of oneway 
 
 
 # **DISCUSSION**
-Here is the link to understand how F-test is calculated https://www.youtube.com/watch?v=-yQb_ZJnFXw.
+
+So after going through the concept of ANOVA we can conclude that there are several types of ANOVA. Many statisticians base ANOVA on the design of the experiment,especially on the protocol that specifies the random assignment of treatments to subjects; the protocol's description of the assignment mechanism should include a specification of the structure of the treatments and of any blocking. It is also common to apply ANOVA to observational data using an appropriate statistical model.
+Some popular designs use the following types of ANOVA:
+
+* One-way ANOVA is used to test for differences among two or more independent groups (means),e.g. different levels of urea application in a crop, or different levels of antibiotic action on several bacterial species, or different levels of effect of some medicine on groups of patients. Typically, however, the one-way ANOVA is used to test for differences among at least three groups, since the two-group case can be covered by a t-test.[65] When there are only two means to compare, the t-test and the ANOVA F-test are equivalent; the relation between ANOVA and t is given by F = t2.
+
+* Factorial ANOVA is used when the experimenter wants to study the interaction effects among the treatments.
+
+* Repeated measures ANOVA is used when the same subjects are used for each treatment (e.g., in a longitudinal study).
+
+* Multivariate analysis of variance (MANOVA) is used when there is more than one response variabHere is the link to understand how F-test is calculated https://www.youtube.com/watch?v=-yQb_ZJnFXw.
 
 # **LANDMARK RESEARCH PAPER**
 
@@ -182,3 +193,5 @@ Here is the link to understand how F-test is calculated https://www.youtube.com/
 6. Blocking, A. "filezilla. pengacara. mh-magister-hukum. sh-sarjana-hukum. kepala-daerah. depokmart. com Layanan Informasi 17 Jam."
 
 7. Moore, David S., and George P. McCabe. Introduction to the Practice of Statistics. WH Freeman/Times Books/Henry Holt & Co, 1989.
+
+***
