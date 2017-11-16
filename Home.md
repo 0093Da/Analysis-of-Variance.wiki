@@ -121,3 +121,14 @@ where the last term is an intercept term. For a more concrete example suppose th
 Then,
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/71b98d7ab058cee5179fa785b602b7b6a44ff624)
 
+**6. Applications**
+
+**7. Discussion**
+
+**8. Landmark research papers in the topic**
+
+**9. Resources** 
+
+**10. References**
+1.https://en.wikipedia.org/wiki/Analysis_of_variance
+2. Gelman, Andrew. "Analysis of variance—why it is more important than ever." The annals of statistics 33.1 (2005): 1-5
