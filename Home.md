@@ -121,9 +121,23 @@ where the last term is an intercept term. For a more concrete example suppose th
 Then,
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/71b98d7ab058cee5179fa785b602b7b6a44ff624)
 
+Significance level 0.05 in comparison of two groups (A and B) indicates that the possibility of taking true hypothesis is 95% and taking wrong hypothesis is 5%. When we do paired comparison of three groups (A with B, B with C and A with C), the possibility of such mistake would be:
+
+1-(0.95×0.95×0.95) = 14.3%.
+
+If we have four groups (A, B, C and D), to compare all them we would do six comparisons: A with B, A with C, A with D, B with C, B with D and C with D. In this case, the probability of accepting wrong hypothesis would be:
+
+1-(0.95×0.95×0.95×0.95×0.95×0.95) = 26.5%.
+
+With increasing the number of paired comparison in multiple groups the probability of accepting wrong statistical hypothesis dramatically increases
+
 **6. Applications**
+ANOVA has following applications:
+1. Practical Applications of Statistics in the Social Science .For this one practical Research Question is that Confidence in the police is tested doing Bivariate analysis on ANOVA
+In the following link its explanation is given in details https://www.southampton.ac.uk/passs/confidence_in_the_police/bivariate_analysis/anova.page
 
 **7. Discussion**
+Here is the link to understand how F-test is calculated https://www.youtube.com/watch?v=-yQb_ZJnFXw.
 
 **8. Landmark research papers in the topic**
 
@@ -141,10 +155,13 @@ Then,
 
 6. Lentner, Marvin; Thomas Bishop (1993). Experimental design and analysis (Second ed.). P.O. Box 884, Blacksburg, VA 24063: Valley Book Company
 
+7. https://www.youtube.com/watch?v=7vLp8MDwgcE&t=183s
+
+
 **10. References**
 
 1.https://en.wikipedia.org/wiki/Analysis_of_variance
 
 2. Gelman, Andrew. "Analysis of variance—why it is more important than ever." The annals of statistics 33.1 (2005): 1-5
 
-3.Gelman, Andrew. "Variance, analysis of. The new Palgrave dictionary of economics." (2008).
+3. Gelman, Andrew. "Variance, analysis of. The new Palgrave dictionary of economics." (2008).
