@@ -28,12 +28,12 @@ Classical ANOVA for balanced data does three things at once:
 In short, ANOVA is a statistical tool used in several ways to develop and confirm an explanation for the observed data.The terminology of ANOVA is largely from the statistical design of experiments. ANOVA is the synthesis of several ideas and it is used for multiple purposes.It is computationally elegant and relatively robust against violations of its assumptions.
 ANOVA provides industrial strength (multiple sample comparison) statistical analysis.It has been adapted to the analysis of a variety of experimental designs.
 
-# ** HISTORY**
+# **HISTORY**
 
 Previously used approaches include hypothesis testing, the partitioning of sums of squares, experimental techniques and the additive model than in the 20th century Analysis of variance was recognized. Ronald Fisher introduced the term variance and proposed its formal analysis in a 1918 article, "The Correlation Between Relatives on the Supposition of Mendelian Inheritance".In 1770 hypothesis testing was performed by Laplace. Laplace and Gauss circa developed least-squares method in 1800 provided an improved method of combining observations .It also initiated much study of the contributions to sums of squares. Laplace soon knew how to estimate a variance from a residual (rather than a total) sum of squares.By 1827 Laplace was using least squares methods to address ANOVA problems regarding measurements of atmospheric tides
 Ronald Fisher in 1921 published first application of the analysis of variance. Analysis of variance became widely known after being included in Fisher's 1925 book Statistical Methods for Research Workers.Randomization models were developed by several researchers on the basis of this. The first was published in Polish by Jerzy Neyman in 1923.One of the attributes of ANOVA which ensured its early popularity was computational elegance. The structure of the additive model allows solution for the additive coefficients by simple algebra rather than by matrix calculations. In the era of mechanical calculators this simplicity was critical. The determination of statistical significance also required access to tables of the F function which were supplied by early statistics texts.
 
-# ** ALGORITHM ** 
+# **ALGORITHM ** 
 
 ## **Variance**
 
